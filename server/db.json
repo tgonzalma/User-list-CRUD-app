@@ -1,0 +1,95 @@
+{
+  "users": [
+    {
+      "id": "2",
+      "isActive": true,
+      "balance": 1120.82,
+      "avatar": "http://placehold.it/32x32",
+      "first_name": "Francine!!",
+      "last_name": "Ingram",
+      "gender": "female"
+    },
+    {
+      "id": "4",
+      "isActive": false,
+      "balance": 1601.54,
+      "avatar": "http://placehold.it/32x32",
+      "first_name": "Henry!",
+      "last_name": "Hunt",
+      "gender": "male"
+    },
+    {
+      "id": "6",
+      "isActive": true,
+      "balance": 2950.3,
+      "avatar": "http://placehold.it/32x32",
+      "first_name": "Tyler",
+      "last_name": "Rocha",
+      "gender": "male"
+    },
+    {
+      "id": "8",
+      "isActive": false,
+      "balance": 2143.38,
+      "avatar": "http://placehold.it/32x32",
+      "first_name": "Davis",
+      "last_name": "Bean",
+      "gender": "male"
+    },
+    {
+      "id": "9",
+      "isActive": false,
+      "balance": 3586.36,
+      "avatar": "http://placehold.it/32x32",
+      "first_name": "Sheri",
+      "last_name": "Cox",
+      "gender": "female"
+    },
+    {
+      "id": "10",
+      "isActive": false,
+      "balance": 3653.26,
+      "avatar": "http://placehold.it/32x32",
+      "first_name": "Sweeney",
+      "last_name": "Mcintyre",
+      "gender": "male"
+    },
+    {
+      "id": "11",
+      "isActive": true,
+      "balance": 2533.26,
+      "avatar": "http://placehold.it/32x32",
+      "first_name": "Fields",
+      "last_name": "Harrington",
+      "gender": "male"
+    },
+    {
+      "id": "12",
+      "isActive": false,
+      "balance": 1905.22,
+      "avatar": "http://placehold.it/32x32",
+      "first_name": "Reeves",
+      "last_name": "Vasquez",
+      "gender": "male"
+    },
+    {
+      "id": "13",
+      "isActive": false,
+      "balance": 3990.01,
+      "avatar": "http://placehold.it/32x32",
+      "first_name": "Amy",
+      "last_name": "Leonard",
+      "gender": "female"
+    },
+    {
+      "id": "14",
+      "isActive": false,
+      "balance": 2449.31,
+      "avatar": "http://placehold.it/32x32",
+      "first_name": "Carissa",
+      "last_name": "Floyd",
+      "gender": "female"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
